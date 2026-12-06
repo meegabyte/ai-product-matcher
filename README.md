@@ -27,6 +27,7 @@ Aplikacja do inteligentnego parowania pozycji z faktur PDF z bazą produktową, 
 pip install -r requirements.txt
 ```
 Windows' users can use script run_windows.bat for initial install.
+
 Użytkownicy Windows mogą skorzystać z pomocniczego skryptu run_windows.bat.
 
 
