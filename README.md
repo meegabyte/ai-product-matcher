@@ -1,5 +1,6 @@
 ﻿# AI Product Matcher (PoC)
 Application for intelligent pairing of items from PDF invoices with the product database, using the local LLM model (Llama 3.2) and TF-IDF algorithms.
+
 Aplikacja do inteligentnego parowania pozycji z faktur PDF z bazą produktową, wykorzystująca lokalny model LLM (Llama 3.2) oraz algorytmy TF-IDF.
 
 
