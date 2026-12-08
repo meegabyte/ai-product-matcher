@@ -15,8 +15,9 @@ pip install -r requirements.txt
 Windows' users can use script run_windows.bat for initial install.
 
 
-Aplikacja do inteligentnego parowania pozycji z faktur PDF z bazą produktową, wykorzystująca lokalny model LLM (Llama 3.2) oraz algorytmy TF-IDF.
 
+
+Aplikacja do inteligentnego parowania pozycji z faktur PDF z bazą produktową, wykorzystująca lokalny model LLM (Llama 3.2) oraz algorytmy TF-IDF.
 
 ## Wymagania
 
